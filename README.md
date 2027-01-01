@@ -93,9 +93,11 @@ The application will open in your default browser at `http://localhost:8501`.
 
 ## 📸 Screenshots
 
-> Add your application screenshots to the `screenshots/` folder and link them below:
-> - `screenshots/main_ui.png` — Main LinguaFlow dark-mode workspace
-> - `screenshots/translation_tts.png` — Translation output with TTS and sidebar history
+### Main Workspace
+![LinguaFlow Main Workspace](screenshots/main_ui.jpg)
+
+### Translation Output, TTS & Export
+![LinguaFlow Translation Output](screenshots/translation_output.jpg)
 
 ---
 
